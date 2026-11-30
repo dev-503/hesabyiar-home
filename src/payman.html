@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="fa" dir="rtl" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>پیمان | نرم‌افزار مدیریت اقساط فروشگاه برای ویندوز</title>
+<meta name="description" content="پیمان؛ نرم‌افزار مدیریت فروش اقساطی برای ویندوز: سررسیدها، یادآوری و پیامک، چک قسط و ضمانت، پرونده مشتری.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fa_IR">
+<meta property="og:title" content="پیمان؛ مدیریت اقساط فروشگاه">
+<meta property="og:description" content="هیچ قسطی از قلم نیفتد.">
+<meta name="theme-color" content="#042025">
+<link rel="icon" href="/assets/payman.svg?v={{ver}}" type="image/svg+xml">
+<link rel="preload" href="/assets/Vazirmatn.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/app.css?v={{ver}}">
+<link rel="stylesheet" href="/assets/payman.css?v={{ver}}">
+<script src="/assets/theme.js?v={{ver}}"></script>
+<script src="/assets/app.js?v={{ver}}" defer></script>
+<script src="/assets/payman.js?v={{ver}}" defer></script>
+</head>
+<body>
+{{sprite}}
+<a class="k-skip-link" href="#main">رفتن به محتوای اصلی</a>
+<header class="k-navbar k-navbar--sticky nav" id="nav">
+  <div class="wrap nav__in">
+    <a class="brand" href="#top"><img src="/assets/payman.svg?v={{ver}}" width="42" height="42" alt=""><b>پیمان</b></a>
+    <nav class="nav__links" id="links" aria-label="اصلی"><a href="#features">قابلیت‌ها</a><a href="#cheques">چک‌ها</a><a href="#plan-sec">برنامه اقساط</a><a href="#faq">پرسش‌ها</a><a href="/">حساب‌یار</a></nav>
+    <button class="k-btn k-btn--tertiary k-btn--icon" id="theme" type="button" aria-label="تغییر تم روشن و تیره">{{i:sun}}</button>
+    <a class="k-btn gold nav__cta" href="#contact">تماس با ما</a>
+    <button class="k-btn k-btn--tertiary k-btn--icon burger" id="burger" type="button" aria-label="منو" aria-expanded="false" aria-controls="links">{{i:menu}}</button>
+  </div>
+</header>
+<main id="main">
+<section class="hero" id="top">
+  <div class="wrap hero__grid">
+    <div class="hero__text">
+      <span class="k-badge k-badge--brand k-badge--lg">{{i:command}} نرم‌افزار مدیریت اقساط · ویندوز</span>
+      <h1>هیچ قسطی<br><span class="shine">از قلم نمی‌افتد</span></h1>
+      <p class="lead"><b>پیمان</b> فروش اقساطی فروشگاه شما را مرتب می‌کند: چه کسی امروز سررسید دارد، چه کسی دیر کرده، کدام چک ضمانت باید برگردد و هر مشتری چقدر خوش‌حساب بوده است.</p>
+      <div class="hero__cta"><a class="k-btn gold k-btn--xl" href="#contact">مشاوره و دمو {{i:arrow-left}}</a><a class="k-btn k-btn--outline k-btn--xl" href="#features">دیدن قابلیت‌ها</a></div>
+      <ul class="ticks"><li>{{i:check}} ساخته‌شده با Rust</li><li>{{i:check}} پایگاه داده SQLite</li><li>{{i:check}} به‌روزرسانی خودکار</li></ul>
+    </div>
+    <figure class="win due" aria-label="نمای نمونه فهرست سررسیدها">
+      <div class="win__bar"><span>پیمان — سررسیدها</span><span class="win__btns" aria-hidden="true"><i>—</i><i>▢</i><i>✕</i></span></div>
+      <table class="k-table"><thead><tr><th>مشتری</th><th>مبلغ قسط</th><th>وضعیت</th></tr></thead><tbody><tr><td><b>مشتری نمونه ۱</b><small>یخچال · قسط ۴ از ۱۰</small></td><td>۴٬۲۰۰٬۰۰۰</td><td><span class="k-badge k-badge--warning k-badge--sm">امروز</span></td></tr><tr><td><b>مشتری نمونه ۲</b><small>لباسشویی · قسط ۷ از ۱۲</small></td><td>۲٬۸۵۰٬۰۰۰</td><td><span class="k-badge k-badge--error k-badge--sm">۵ روز تأخیر</span></td></tr><tr><td><b>مشتری نمونه ۳</b><small>تلویزیون · قسط ۲ از ۸</small></td><td>۳٬۶۰۰٬۰۰۰</td><td><span class="k-badge k-badge--info k-badge--sm">۳ روز دیگر</span></td></tr><tr><td><b>مشتری نمونه ۴</b><small>اجاق گاز · قسط ۶ از ۶</small></td><td>۱٬۹۰۰٬۰۰۰</td><td><span class="k-badge k-badge--success k-badge--sm">تسویه شد</span></td></tr></tbody></table>
+      <figcaption>طرح نمایشی با داده‌های فرضی</figcaption>
+    </figure>
+  </div>
+</section>
+<section class="sec sec--alt" id="pain"><div class="wrap">
+  <header class="head reveal"><span class="eyebrow">دردهای آشنا</span><h2>دفتر اقساط دیگر جواب نمی‌دهد</h2></header>
+  <div class="cards3">
+    <article class="k-card pain reveal"><p class="q">«این ماه کی قسط داشت؟»</p><p class="a">{{i:calendar}}<span>سررسیدهای نزدیک و عقب‌افتاده، آماده و مرتب.</span></p></article>
+    <article class="k-card pain reveal"><p class="q">«چک ضمانتش رو پس دادیم؟»</p><p class="a">{{i:cheque}}<span>چک ضمانت جدا از چک اقساط ثبت می‌شود.</span></p></article>
+    <article class="k-card pain reveal"><p class="q">«این مشتری قبلاً خوش‌حساب بوده؟»</p><p class="a">{{i:users}}<span>پرونده مشتری با سابقه پرداخت به‌موقع و دیرکرد.</span></p></article>
+  </div>
+</div></section>
+<section class="sec" id="features"><div class="wrap">
+  <header class="head reveal"><span class="eyebrow">قابلیت‌ها</span><h2>همه‌چیز فروش اقساطی، کنار هم</h2></header>
+  <div class="bento"><article class="k-card tile reveal">{{i:users}}<h3>پرونده مشتری</h3><p>تعداد اقلام خریداری‌شده، فاکتورها و وضعیت تسویه هر مشتری در یک نگاه.</p></article><article class="k-card tile reveal">{{i:receipt}}<h3>اقساط هر فاکتور</h3><p>برای هر فاکتور ببینید چند قسط پرداخت شده و چند قسط مانده است.</p></article><article class="k-card tile reveal">{{i:calendar}}<h3>سررسیدهای پیش‌رو</h3><p>فهرست اقساط امروز، روزهای آینده و عقب‌افتاده، تا پیگیری از قلم نیفتد.</p></article><article class="k-card tile reveal">{{i:bell}}<h3>یادآوری مشتری</h3><p>یادآوری سررسید قسط، پیش از آن‌که دیر شود.</p></article><article class="k-card tile reveal">{{i:sms}}<h3>پیامک با ایران پیامک</h3><p>ارسال پیامک یادآوری از داخل برنامه از طریق سرویس ایران پیامک.</p></article><article class="k-card tile reveal">{{i:cheque}}<h3>دو نوع چک</h3><p>چک هر قسط و چک ضمانت، جدا از هم و با هدف مشخص.</p></article><article class="k-card tile reveal">{{i:check-circle}}<h3>خوش‌حسابی و تأخیر</h3><p>وضعیت تسویه به‌موقع یا دیرکرد، برای تصمیم بهتر در فروش بعدی.</p></article><article class="k-card tile reveal">{{i:refresh}}<h3>به‌روزرسانی خودکار</h3><p>مقایسه نسخه و دریافت نسخه جدید از داخل خود برنامه.</p></article></div>
+</div></section>
+<section class="sec sec--alt" id="cheques"><div class="wrap">
+  <header class="head reveal"><span class="eyebrow">مدیریت چک</span><h2>دو چک، دو سرنوشت</h2></header>
+  <div class="duo">
+    <article class="k-card tile reveal">{{i:cheque}}<h3>چک قسط</h3><p>به یک قسط مشخص وصل است و برای پرداخت همان قسط استفاده می‌شود.</p><ol class="path"><li>دریافت</li><li>سررسید قسط</li><li>پرداخت قسط</li></ol></article>
+    <article class="k-card tile reveal">{{i:shield-check}}<h3>چک ضمانت</h3><p>فقط پشتوانه خرید است و بعد از تسویه کامل به مشتری برمی‌گردد.</p><ol class="path"><li>دریافت ضمانت</li><li>تسویه کامل</li><li>عودت به مشتری</li></ol></article>
+  </div>
+</div></section>
+<section class="sec" id="plan-sec"><div class="wrap cost">
+  <div class="reveal"><span class="eyebrow">امتحان کنید</span><h2>برنامه اقساط را همین‌جا ببینید</h2><p class="lead">محاسبه نمونه با کارمزد ساده ماهانه؛ عددها را تغییر دهید.</p>
+    <div class="sliders">
+      <label><span>قیمت کالا <output id="o-price"></output></span><input type="range" id="price" min="5" max="500" step="1" value="60"></label>
+      <label><span>پیش‌پرداخت <output id="o-down"></output></span><input type="range" id="down" min="0" max="80" step="5" value="30"></label>
+      <label><span>تعداد اقساط <output id="o-count"></output></span><input type="range" id="count" min="2" max="24" step="1" value="10"></label>
+      <label><span>کارمزد ماهانه <output id="o-fee"></output></span><input type="range" id="fee" min="0" max="6" step="0.5" value="3"></label>
+    </div>
+  </div>
+  <div class="k-card result reveal"><small>مبلغ هر قسط</small><strong id="each" aria-live="polite">—</strong>
+    <dl><div><dt>جمع پرداختی مشتری</dt><dd id="sum"></dd></div><div><dt>جمع کارمزد</dt><dd id="feeall"></dd></div></dl>
+    <div class="plan" tabindex="0" role="region" aria-label="جدول اقساط"><table class="k-table"><thead><tr><th>قسط</th><th>سررسید</th><th>مبلغ</th></tr></thead><tbody id="plan"></tbody></table></div>
+  </div>
+</div></section>
+<section class="sec sec--alt" id="faq"><div class="wrap narrow"><header class="head reveal"><span class="eyebrow">پرسش‌های پرتکرار</span><h2>درباره پیمان</h2></header><div class="k-accordion">{{faq}}</div></div></section>
+<section class="sec join" id="contact">
+  <div class="wrap join__box reveal">
+    <div class="join__text">
+      <img src="/assets/payman.svg?v={{ver}}" width="140" height="140" alt="" loading="lazy">
+      <h2>پیمان را ببینید<br><span class="shine">با ما در تماس باشید</span></h2>
+      <p>برای مشاوره، دیدن دمو و اطلاع از شرایط پیمان، تماس بگیرید یا ایمیل بزنید.</p>
+    </div>
+    <div class="contacts">
+      <a class="k-card contact" href="tel:+989352101584">{{i:phone}}<span><small>تماس</small><b dir="ltr">۰۹۳۵ ۲۱۰ ۱۵۸۴</b></span></a>
+      <a class="k-card contact" href="mailto:m@poahtone.ir">{{i:mail}}<span><small>ایمیل</small><b dir="ltr">m@poahtone.ir</b></span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="foot"><div class="wrap foot__in">
+  <a class="brand" href="#top"><img src="/assets/payman.svg?v={{ver}}" width="42" height="42" alt="" loading="lazy"><b>پیمان</b></a><p>نرم‌افزار مدیریت اقساط برای ویندوز</p>
+  <nav aria-label="پانویس"><a href="#features">قابلیت‌ها</a><a href="#contact">تماس با ما</a><a href="/">نرم‌افزار حسابداری حساب‌یار</a></nav>
+  <small>© ۱۴۰۵ پیمان · رابط با <a href="/assets/Kashi-LICENSE.txt">کاشی (MIT)</a> و <a href="/assets/Vazirmatn-OFL.txt">فونت وزیرمتن (OFL)</a></small>
+</div></footer>
+<a class="k-btn gold k-btn--xl sticky-cta" id="sticky" href="#contact">تماس با ما {{i:arrow-left}}</a>
+</body>
+</html>

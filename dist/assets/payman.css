@@ -1,0 +1,12 @@
+/* پیمان: رنگ و ظاهر از site.css حساب‌یار؛ اینجا فقط چیدمان اختصاصی */
+.pm .tile{align-content:start}
+.due{margin:0;min-inline-size:0}.due table,.plan table{inline-size:100%;text-align:start}
+.due td,.due th{padding:.7rem .75rem;text-align:start}.due td small{display:block;color:var(--k-text-tertiary);font-size:.75rem}.due td:last-child{white-space:nowrap}
+.duo{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,20rem),1fr));gap:1rem}
+.path{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;padding:0;margin:.75rem 0 0}
+.path li{display:flex;align-items:center;gap:.5rem;font-size:.85rem}
+.path li::before{content:"";inline-size:.6rem;block-size:.6rem;border-radius:50%;background:var(--gold)}
+.path li:not(:last-child)::after{content:"←";color:var(--k-text-tertiary)}
+.plan{max-block-size:17rem;overflow:auto;border:1px solid var(--k-border-secondary);border-radius:.75rem}
+.plan th{position:sticky;top:0;background:var(--k-bg-muted)}.plan td,.plan th{padding:.45rem .6rem;text-align:start;font-size:.82rem}
+@media(max-width:24rem){.due td,.due th{padding:.5rem .35rem;font-size:.8rem}}
