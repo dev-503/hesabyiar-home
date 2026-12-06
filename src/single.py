@@ -23,7 +23,7 @@ export default {
   async fetch(request) {
     if (request.method !== "GET" && request.method !== "HEAD") return new Response("Method not allowed", { status: 405, headers: SECURITY });
     const url = new URL(request.url);
-    const path = url.pathname === "/" ? "/index.html" : /^\/payman\/?$/.test(url.pathname) ? "/payman.html" : url.pathname;
+    const path = url.pathname === "/" ? "/index.html" : /^\/payman\/?$/.test(url.pathname) ? "/payman.html" : /^\/mobile\/?$/.test(url.pathname) ? "/mobile.html" : url.pathname;
     if (!Object.hasOwn(FILES, path)) return new Response("صفحه پیدا نشد", { status: 404, headers: { "content-type": "text/plain; charset=utf-8", ...SECURITY } });
     const [type, binary, data] = FILES[path];
     let body = data;

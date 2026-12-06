@@ -1,6 +1,6 @@
 # python3 src/build.py  → dist/index.html و dist/assets/app.css
 import re, json, subprocess, hashlib, pathlib, os
-from content import MODULES, FAQ, PAYMAN_FAQ
+from content import MODULES, FAQ, PAYMAN_FAQ, MOBILE_FAQ
 root=pathlib.Path(__file__).resolve().parent.parent
 K=pathlib.Path(os.environ.get('KASHI','/home/claude/sepantapouya/kashi'))/'packages'
 page=(root/'src/page.html').read_text()
@@ -33,10 +33,13 @@ css=re.sub(r'/\*.*?\*/','',css,flags=re.S); css=re.sub(r'\n\s*\n+','\n',css)
 (root/'dist/assets/app.css').write_text(css)
 A=root/'dist/assets'
 pm_css=(root/'src/payman.css').read_text(); (A/'payman.css').write_text(pm_css)
-ver=hashlib.sha256((css+pm_css+(A/'app.js').read_text()+(A/'payman.js').read_text()+(A/'payman.svg').read_text()).encode()).hexdigest()[:8]
+mb_css=(root/'src/mobile.css').read_text(); (A/'mobile.css').write_text(mb_css)
+ver=hashlib.sha256((css+pm_css+mb_css+(root/'src/mobile.html').read_text()+(root/'src/page.html').read_text()+(A/'app.js').read_text()+(A/'payman.js').read_text()+(A/'payman.svg').read_text()).encode()).hexdigest()[:8]
 pm=(root/'src/payman.html').read_text()
 pm=pm.replace('{{faq}}',''.join(f'<details class="k-accordion__item" name="faq"{" open" if i==0 else ""}><summary class="k-accordion__trigger">{q}</summary><div class="k-accordion__content">{a}</div></details>' for i,(q,a) in enumerate(PAYMAN_FAQ)))
 pm=sprites(re.sub(r'\{\{i:([a-z0-9-]+)\}\}',lambda m:ic(m[1]),pm))
-for name,html in (('index.html',page),('payman.html',pm)):
+mb=(root/'src/mobile.html').read_text().replace('{{faq}}',''.join(f'<details class="k-accordion__item" name="faq"{" open" if i==0 else ""}><summary class="k-accordion__trigger">{q}</summary><div class="k-accordion__content">{a}</div></details>' for i,(q,a) in enumerate(MOBILE_FAQ)))
+mb=sprites(re.sub(r'\{\{i:([a-z0-9-]+)\}\}',lambda m:ic(m[1]),mb))
+for name,html in (('index.html',page),('payman.html',pm),('mobile.html',mb)):
     html=html.replace('{{ver}}',ver); assert '{{' not in html,name
     (root/'dist'/name).write_text(html); print('ok',name,len(html))

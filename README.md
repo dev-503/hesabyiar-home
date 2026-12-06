@@ -2,6 +2,7 @@
 
 - `/` حساب‌یار (حسابداری تولیدی و بازرگانی)
 - `/payman` پیمان (مدیریت اقساط)
+- `/mobile` حسابداری موبایل پیمان
 
 سایت کاملاً ایستا است؛ فرم، پایگاه داده و رمز ندارد.
 
@@ -16,6 +17,7 @@
 |---|---|
 | متن حساب‌یار | `src/page.html` |
 | متن پیمان | `src/payman.html` |
+| متن حسابداری موبایل | `src/mobile.html` و `src/mobile.css` |
 | قابلیت‌ها و پرسش‌ها | `src/content.py` |
 | ظاهر | `src/site.css` و `src/payman.css` |
 | رفتار صفحه | `dist/assets/app.js` و `dist/assets/payman.js` |
